@@ -8,7 +8,7 @@ Explorando tecnologias, desenvolvendo conhecimentos e transformando ideias em pr
 
 ## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na Universidade Tuiuti do Paraná (UTP), com interesse em tecnologia e desenvolvimento de software.
+Sou estudante de Análise e Desenvolvimento de Sistemas na Universidade Tuiuti do Paraná (UTP), com interesse em tecnologia, banco de dados, ciência e análise de dados.
 
 Atualmente, trabalho como Jovem Aprendiz na área de Suporte Técnico da Trombini, onde tenho a oportunidade de conhecer a rotina profissional da área de tecnologia da informação e desenvolver novas competências.
 
